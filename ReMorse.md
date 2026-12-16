@@ -15,3 +15,6 @@ The challenge involves analyzing a video file that appears to have an old film e
 3. **Run the web tool.** It will take some time but the flag will be generated (only the 32 char hex). Enter the flag in all lowercase.
 
 4. **Flag.** L3m0n{70850c43ec83827caeab641a8739daf5}
+
+## Image Proof:
+<img width="1492" height="922" alt="Screenshot 2026-12-15 073337" src="https://github.com/user-attachments/assets/f083e79e-77ef-4ebe-ba0a-85de6dc4e496" />
